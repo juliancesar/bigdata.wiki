@@ -13,6 +13,7 @@
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html
 * https://zeppelin.apache.org/docs/0.6.1/interpreter/elasticsearch.html
 * https://community.hortonworks.com/articles/54755/enabling-the-zeppelin-elasticsearch-interpreter.html
+* Painel: https://github.com/royrusso/elasticsearch-HQ
 
 ### Acessos
 
