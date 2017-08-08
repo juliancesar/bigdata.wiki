@@ -17,3 +17,4 @@
 ### Acessos
 
 * Kibana: kibana/changeme
+* Elastic Search: elastic/changeme
